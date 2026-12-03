@@ -434,6 +434,7 @@ There is no contact form and no visible email address. The contact section gives
 55. Replaced the column masonry with justified rows: horizontal images receive wider slots, portrait images narrower slots, and each row fills the width.
 56. Folded the fountain into the Outdoor spaces value and removed the separate Fountain row.
 57. Tightened the contact map to a closer view, reduced the river, and moved the large circle onto the palace location slightly off-centre.
+58. Removed the address line from the menu footer, leaving the language selector.
 
 ## 13. Credits
 
