@@ -15,7 +15,7 @@ Static website for **Palacio Bela Vista**, a Pombaline palace at **Rua do Ataíd
 
 ## 1. Project overview
 
-A private Pombaline residence in Lisbon, presented through film, a 25-image gallery, an Overview of the property and a direct full-dossier request.
+A private Pombaline residence in Lisbon, presented through film, a 20-image gallery, an Overview of the property and a direct full-dossier request.
 
 | Field | Value |
 | --- | --- |
@@ -46,10 +46,10 @@ de/index.html               German
 ja/index.html               Japanese
 it/index.html               Italian
 
-app.js                      Menu, filters, lightbox, film
+app.js                      Menu, gallery, lightbox, film
 assets/img/                 Responsive AVIF/WebP/JPEG, map, icons, OG card
 assets/video/               Film, poster, English VTT
-qr/                         Print-ready postcard QR SVG
+qr/                         Video QR assets (SVG + high-resolution PNG)
 favicons, site.webmanifest, robots.txt, _headers, vercel.json, .nojekyll
 README.md
 FONT-LICENSES.md
@@ -171,9 +171,9 @@ The page is ordered for a real-estate reader rather than an editorial one:
 **Header → Video → Gallery → Overview → Contact → Footer.**
 
 - **Video** opens with a postcard cover panel: framed 1:1 entrance-hall film poster beside a cream text panel with the supplied emblem, two-line wordmark, location, promise, sale line and an editorial play plaque. Contact and Gallery links sit below the panel.
-- **Gallery** follows immediately: 25 photographs, filters and lightbox.
-- **Contact** gives the address, appointment note and the static antique area map, with no pin, coordinates or price.
-- **Overview** replaces the old Property and Characteristics sections. It uses the old Property introduction and a twelve-field grid: property type, nearest metro, reported area, reported plot area, rooms, bedrooms, bathrooms, build year, construction materials, structural features, outdoor spaces and sustainability status. The reported figures are 1,036.68 m², 488.49 m², 25 rooms, 12 bedrooms and 1783, with a garden and two terraces. Bathroom schedule and floor count remain to be confirmed; the grid carries that caveat. Coordinates and asking price are no longer published.
+- **Gallery** follows immediately: 20 photographs, a three-line supporting note beside the title, no visible captions and a lightbox.
+- **Contact** gives viewing enquiries, a private-viewing button and the static antique area map with a translucent target circle; the street address block, coordinates and price are removed.
+- **Overview** carries the new presentation copy — “A Private Palace for Sale in Lisbon” — with the Misericórdia/Chiado introduction, the family accounts about Onassis, Jacqueline Kennedy, Maria Callas, Gulbenkian and Ian Fleming, and the heritage closing line. It uses an eleven-field grid: property type, nearest metro, reported area, reported plot area, rooms, bedrooms, sanitary spaces (8; the source note “VC Bathrooms 8” does not specify bathrooms, WC or total, so it is not split), build year, construction materials, structural features and outdoor spaces. The generic verification note and the sustainability field are removed; the full-dossier button now sits below the grid.
 - The former Craft section is removed; its six photographs already live in the gallery, and the craft detail remains in the captions and Overview facts.
 - **Contact** has no form and no visible email address. It opens with the italic **Discover the Palacio**, sets **Private film & viewing enquiries** beneath it, then gives the address, appointment note, a small antique-style area map without a location pin, and an outlined **Request the full dossier** button whose `mailto:` goes to `palaciobelavista@gmail.com` with a prefilled localized subject and body.
 - **Footer** carries the supplied emblem, an uppercase two-line wordmark, a minimal copyright line, Back to Top and the eleven-language selector.
@@ -184,7 +184,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 - The gallery remains full-bleed on dark ink; craft images sit as framed plates on a cream mount; explicit dimensions and responsive AVIF/WebP/JPEG.
 - Video poster and below-fold images use native lazy loading; the contact map is eager-loaded and uses the pre-styled antique area artwork.
 - Visible third-party watermarks were removed by seam-cropping quiet areas and blending, not painting over architecture.
-- Gallery: 3-column masonry desktop, 2-column tablet, 84%-viewport snap carousel mobile. One gallery, no filters and no photograph count; all 25 images remain.
+- Gallery: 3-column masonry desktop, 2-column tablet, 84%-viewport snap carousel mobile. One gallery, no filters, no photograph count and no visible captions; 20 images remain after removing the lantern, balcony, garden elevation, recital and painted-ceiling plates.
 - Hover/focus: soft brass radial light + thin inset frame; captions over a bottom gradient.
 - Lightbox: near-black blurred backdrop, large image, title/category, count, arrows, keyboard/swipe, no thumbnail strip; selects a viewport-appropriate variant instead of upscaling.
 
@@ -338,12 +338,12 @@ npx lighthouse https://fernangz.github.io/palaciobelavista.com/ \
 
 ## 9. Assets
 
-- 25 gallery photographs in AVIF/WebP/JPEG at multiple widths, regenerated from the clean sources supplied in `assets/pictures/` (source folder kept out of the published repo). The garden-walk image was already clean and has no matching source file, so it was retained.
+- 20 gallery photographs in AVIF/WebP/JPEG at multiple widths, regenerated from the clean sources supplied in `assets/pictures/` (source folder kept out of the published repo). The garden-walk image was already clean and has no matching source file, so it was retained. Five photographs were removed in the 28 November review.
 - Original clean source photography lives in `assets/pictures/` and is kept out of the published repo; only the responsive derivatives are committed.
 - Film `assets/video/palacio-belavista.mp4`, 42 s H.264 fast-start; 1:1 entrance-hall poster in AVIF/WebP/JPEG; `palacio-belavista-en.vtt`.
-- Static OSM-derived antique area map in JPEG at three widths; no pin; OSM attribution.
+- Static OSM-derived antique area map in JPEG at three widths with a translucent target circle; OSM attribution.
 - OG card `assets/img/og-image.jpg` (1200×630) in the postcard system with the supplied emblem; favicon, Apple touch and PWA icons derived from the same emblem.
-- Postcard QR `qr/palacio-belavista-play-qr.svg` (1200×1200 SVG, cream/ink/brass) pointing to `https://palaciobelavista.com/?play`.
+- Video QR in `qr/palacio-belavista-play-qr.svg` and high-resolution `.png`, black on white with the caption “SCAN TO DISCOVER THE PALACE”, pointing to `https://palaciobelavista.com/?play`. The QR decodes correctly; the custom domain must resolve before the file is sent to print.
 - Fonts are embedded as subsets; `FONT-LICENSES.md` records the Noto licences.
 - Unused wide hero image variants and the duplicate `favicon-48.png` were removed after the page restructure; the remaining asset set is fully referenced. The supplied postcard artwork stays outside the published assets.
 - Original masters/build pipeline are outside this publishing repo.
@@ -414,6 +414,7 @@ There is no contact form and no visible email address. The contact section gives
 35. Applied the confirmed review: Video → Gallery → Overview → Contact; removed Property, Craft and FAQ; removed gallery filters/count; replaced the mark with the supplied SVG emblem; moved the map to Contact as an antique area view without a pin; removed visible email, coordinates and price; switched mailto to `palaciobelavista@gmail.com`; simplified the footer and kept all eleven languages.
 36. Reduced the header/menu emblem, enlarged the cover emblem, and regenerated the favicon, Apple touch and PWA icons from the supplied SVG.
 37. Replaced the gallery, poster and OG photography with derivatives made from the clean watermark-free sources in `assets/pictures/`; kept the original sources outside the published repo.
+38. Applied the 28 November French review: new home signature; three-line gallery note; removed five gallery photographs and visible captions; new property presentation and eleven-field Overview; moved and enlarged the dossier CTA; removed the contact address and dossier button; added the private-viewing CTA and map target; generated the black-and-white video QR in SVG and PNG.
 
 ## 13. Credits
 

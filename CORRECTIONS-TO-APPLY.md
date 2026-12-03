@@ -77,7 +77,7 @@ The supplied emblem is a detailed black engraving. It needs a brass treatment in
 
 ### Result
 
-A single 25-image gallery with no filters, no count and no separate Craft section.
+A single 20-image gallery with no filters, no count, no visible captions and no separate Craft section; five plates were removed in the 28 November review.
 
 ## 6. Overview section
 
