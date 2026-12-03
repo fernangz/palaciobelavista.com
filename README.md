@@ -149,7 +149,7 @@ The supplied postcard is now the site’s visual system: cream stock, split phot
 
 - Navigation enters the full-screen menu below 68rem; it never wraps or crowds on tablets.
 - Footer stays 2-column until 90rem so translated labels fit.
-- Gallery: variable-height masonry with round-robin columns — three desktop, two tablet — and snap carousel mobile; items read 1-2-3, then 4-5-6.
+- Gallery: variable-height masonry with round-robin columns — three desktop, two tablet — and snap carousel mobile; items read 1-2-3, then 4-5-6, under a full-width title.
 - Buttons use `0.12em` tracking at 16px to avoid unnecessary wrapping.
 - German compounds hyphenate; footer headings are non-breaking.
 - No horizontal overflow at 320, 360, 390, 412, 768, 960, 1024, 1280 or 1440px in the Latin locales.
@@ -171,7 +171,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 **Header → Video → Gallery → Overview → Contact → Footer.**
 
 - **Video** opens with a postcard cover panel: framed 1:1 entrance-hall film poster beside a cream text panel with the supplied emblem, two-line wordmark, location, promise, sale line and an editorial play plaque. Contact and Gallery links sit below the panel.
-- **Gallery** follows immediately: 20 photographs, a three-line supporting note beside the title, no visible captions and a lightbox.
+- **Gallery** follows immediately: 20 photographs, a full-width title, no visible captions and a lightbox.
 - **Contact** gives a private-viewing button and the static antique area map with a large decorative circle; the viewing-enquiries line, street address block, coordinates and price are removed.
 - **Overview** carries the new presentation copy — “A Private Palace for Sale in Lisbon” — with the Misericórdia/Chiado introduction, the expanded history of royalty, nobility and international figures including Aristotle Onassis, Jacqueline Kennedy Onassis, Calouste Gulbenkian, Maria Callas, Amália Rodrigues and Ian Fleming, and the heritage closing line. It uses a twelve-field grid: property type, nearest metro, reported area, reported plot area, rooms, bedrooms, sanitary spaces (8; the source note “VC Bathrooms 8” does not specify bathrooms, WC or total, so it is not split), build year, construction materials, structural features, outdoor spaces and fountain (stone fountain). The introduction also names the stone fountain. The generic verification note and the sustainability field are removed; the full-dossier button now sits below the grid.
 - The former Craft section is removed; its six photographs already live in the gallery, and the craft detail remains in the captions and Overview facts.
@@ -430,6 +430,7 @@ There is no contact form and no visible email address. The contact section gives
 51. Removed the “History. Beauty. A home like no other.” line and set the home signature in italic.
 52. Removed the decorative dot from the Gallery and Contact eyebrow labels.
 53. Changed the Gallery eyebrow to the direct label without the article in every locale.
+54. Removed the three-line gallery note and let the title occupy the full width.
 
 ## 13. Credits
 
