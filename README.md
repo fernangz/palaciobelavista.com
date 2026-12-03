@@ -92,7 +92,7 @@ The supplied postcard is now the site’s visual system: cream stock, split phot
 - Body: `1.0625rem` mobile, `1.09rem` desktop, 1.7 line-height.
 - **Every label, caption, nav item and footer line has a 1rem/16px floor.**
 - Overview labels and contact metadata use the 1rem floor; values use the serif body size.
-- Italic lines carry the emotional register: “History. Beauty. A home like no other.” and “Discover the residence.”
+- Italic lines carry the emotional register, led by the home signature “A palace with a past. A future of your own.”
 - Menu/gallery numerals use tracked Noto Sans as editorial folios, not UI counters.
 - **Script coverage:** Noto Serif and Noto Sans carry Latin and Cyrillic, so Russian uses the same serif/sans pairing as the Latin pages, with Cyrillic glyphs included in the embedded subsets.
 - All pages use the same two CSS families, `Noto Serif` and `Noto Sans`. Script-specific faces are registered under those same family names with `unicode-range`, so there are no per-language font stacks or duplicated font-family rules.
@@ -427,6 +427,7 @@ There is no contact form and no visible email address. The contact section gives
 48. Set the antique map caption to 1rem padding with zero margin.
 49. Removed the “Viewing enquiries.” line from Contact.
 50. Added the stone fountain to the property introduction and a dedicated Fountain specification row.
+51. Removed the “History. Beauty. A home like no other.” line and set the home signature in italic.
 
 ## 13. Credits
 
