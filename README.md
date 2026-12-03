@@ -428,6 +428,7 @@ There is no contact form and no visible email address. The contact section gives
 49. Removed the “Viewing enquiries.” line from Contact.
 50. Added the stone fountain to the property introduction and a dedicated Fountain specification row.
 51. Removed the “History. Beauty. A home like no other.” line and set the home signature in italic.
+52. Removed the decorative dot from the Gallery and Contact eyebrow labels.
 
 ## 13. Credits
 
