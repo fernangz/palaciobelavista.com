@@ -418,6 +418,7 @@ There is no contact form and no visible email address. The contact section gives
 39. Added the expanded palace history to the property presentation and reordered the 20 gallery images: façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
 40. Increased the Overview paragraph size to 1.2rem, removed the documentation caveat and set the desktop title on one line.
 41. Changed the gallery from column-flow masonry to a row-major square grid, so images read 1-2-3 then 4-5-6.
+42. Swapped the music room ahead of the drawing room in the gallery sequence.
 
 ## 13. Credits
 
