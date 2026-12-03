@@ -149,7 +149,7 @@ The supplied postcard is now the site’s visual system: cream stock, split phot
 
 - Navigation enters the full-screen menu below 68rem; it never wraps or crowds on tablets.
 - Footer stays 2-column until 90rem so translated labels fit.
-- Gallery: variable-height masonry with round-robin columns — three desktop, two tablet — and snap carousel mobile; items read 1-2-3, then 4-5-6, under a full-width title.
+- Gallery: justified row masonry — full-width rows, horizontal images wider and portrait images narrower — under a full-width title, with a snap carousel on mobile.
 - Buttons use `0.12em` tracking at 16px to avoid unnecessary wrapping.
 - German compounds hyphenate; footer headings are non-breaking.
 - No horizontal overflow at 320, 360, 390, 412, 768, 960, 1024, 1280 or 1440px in the Latin locales.
@@ -184,7 +184,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 - The gallery remains full-bleed on dark ink; craft images sit as framed plates on a cream mount; explicit dimensions and responsive AVIF/WebP/JPEG.
 - Video poster and below-fold images use native lazy loading; the contact map is eager-loaded and uses the pre-styled antique area artwork.
 - Visible third-party watermarks were removed by seam-cropping quiet areas and blending, not painting over architecture.
-- Gallery: variable-height masonry with round-robin columns — three desktop, two tablet — and 84%-viewport snap carousel mobile. One gallery, no filters, no photograph count and no visible captions; 20 images remain after removing the lantern, balcony, garden elevation, recital and painted-ceiling plates; they are ordered façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
+- Gallery: justified row masonry — full-width rows, horizontal images wider and portrait images narrower — with an 84%-viewport snap carousel mobile. One gallery, no filters, no photograph count and no visible captions; 20 images remain after removing the lantern, balcony, garden elevation, recital and painted-ceiling plates; they are ordered façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
 - Hover/focus: soft brass radial light + thin inset frame; captions over a bottom gradient.
 - Lightbox: near-black blurred backdrop, large image, count, arrows, keyboard/swipe, no title/category caption and no thumbnail strip; selects a viewport-appropriate variant instead of upscaling.
 
@@ -431,6 +431,7 @@ There is no contact form and no visible email address. The contact section gives
 52. Removed the decorative dot from the Gallery and Contact eyebrow labels.
 53. Changed the Gallery eyebrow to the direct label without the article in every locale.
 54. Removed the three-line gallery note and let the title occupy the full width.
+55. Replaced the column masonry with justified rows: horizontal images receive wider slots, portrait images narrower slots, and each row fills the width.
 
 ## 13. Credits
 
