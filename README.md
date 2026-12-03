@@ -173,7 +173,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 - **Video** opens with a postcard cover panel: framed 1:1 entrance-hall film poster beside a cream text panel with the supplied emblem, two-line wordmark, location, promise, sale line and an editorial play plaque. Contact and Gallery links sit below the panel.
 - **Gallery** follows immediately: 20 photographs, a three-line supporting note beside the title, no visible captions and a lightbox.
 - **Contact** gives a private-viewing button and the static antique area map with a large decorative circle; the viewing-enquiries line, street address block, coordinates and price are removed.
-- **Overview** carries the new presentation copy — “A Private Palace for Sale in Lisbon” — with the Misericórdia/Chiado introduction, the expanded history of royalty, nobility and international figures including Aristotle Onassis, Jacqueline Kennedy Onassis, Calouste Gulbenkian, Maria Callas, Amália Rodrigues and Ian Fleming, and the heritage closing line. It uses an eleven-field grid: property type, nearest metro, reported area, reported plot area, rooms, bedrooms, sanitary spaces (8; the source note “VC Bathrooms 8” does not specify bathrooms, WC or total, so it is not split), build year, construction materials, structural features and outdoor spaces. The generic verification note and the sustainability field are removed; the full-dossier button now sits below the grid.
+- **Overview** carries the new presentation copy — “A Private Palace for Sale in Lisbon” — with the Misericórdia/Chiado introduction, the expanded history of royalty, nobility and international figures including Aristotle Onassis, Jacqueline Kennedy Onassis, Calouste Gulbenkian, Maria Callas, Amália Rodrigues and Ian Fleming, and the heritage closing line. It uses a twelve-field grid: property type, nearest metro, reported area, reported plot area, rooms, bedrooms, sanitary spaces (8; the source note “VC Bathrooms 8” does not specify bathrooms, WC or total, so it is not split), build year, construction materials, structural features, outdoor spaces and fountain (stone fountain). The introduction also names the stone fountain. The generic verification note and the sustainability field are removed; the full-dossier button now sits below the grid.
 - The former Craft section is removed; its six photographs already live in the gallery, and the craft detail remains in the captions and Overview facts.
 - **Contact** has no form and no visible email address. It opens with the italic **Discover the Palacio**, followed by a large **Request a private viewing** button whose `mailto:` goes to `palaciobelavista@gmail.com` with a prefilled localized subject and body, and a small antique-style area map.
 - **Footer** carries the supplied emblem, an uppercase two-line wordmark, a minimal copyright line, Back to Top and the eleven-language selector.
@@ -426,6 +426,7 @@ There is no contact form and no visible email address. The contact section gives
 47. Removed the lightbox title and detail caption, leaving the image, count and navigation.
 48. Set the antique map caption to 1rem padding with zero margin.
 49. Removed the “Viewing enquiries.” line from Contact.
+50. Added the stone fountain to the property introduction and a dedicated Fountain specification row.
 
 ## 13. Credits
 
