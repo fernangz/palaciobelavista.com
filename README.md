@@ -186,7 +186,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 - Visible third-party watermarks were removed by seam-cropping quiet areas and blending, not painting over architecture.
 - Gallery: variable-height masonry with round-robin columns — three desktop, two tablet — and 84%-viewport snap carousel mobile. One gallery, no filters, no photograph count and no visible captions; 20 images remain after removing the lantern, balcony, garden elevation, recital and painted-ceiling plates; they are ordered façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
 - Hover/focus: soft brass radial light + thin inset frame; captions over a bottom gradient.
-- Lightbox: near-black blurred backdrop, large image, title/category, count, arrows, keyboard/swipe, no thumbnail strip; selects a viewport-appropriate variant instead of upscaling.
+- Lightbox: near-black blurred backdrop, large image, count, arrows, keyboard/swipe, no title/category caption and no thumbnail strip; selects a viewport-appropriate variant instead of upscaling.
 
 ### Video, Overview and map
 
@@ -221,7 +221,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 - Footer reflows earlier; German compounds hyphenate; long email addresses wrap safely.
 - Icon-only controls have accessible names; text controls stay text; brass is darkened to brass-deep on light paper.
 - Body copy, headings and contact text remain selectable; media, navigation, buttons and UI labels use `user-select:none`. Links and buttons use `pointer`, gallery images use `zoom-in`, disabled controls use `not-allowed`, and body text keeps the normal text cursor.
-- New locales translate `alt`, `aria-label`, lightbox titles/captions, gallery category labels, contact copy and the film close controls.
+- New locales translate `alt`, `aria-label`, gallery category labels, contact copy and the film close controls.
 - Arabic keeps native RTL reading order; focus order follows the DOM.
 
 ### Rejected directions
@@ -423,6 +423,7 @@ There is no contact form and no visible email address. The contact section gives
 44. Scoped the full-width rule to h2-h4 so the two-line “Palacio / Bela Vista” H1 remains unchanged.
 45. Rebuilt the contact map from the requested z15 view in a sepia old-map style, with a large decorative circle above the centre and no location pin.
 46. Restored the variable-height masonry gallery and distributed items round-robin across columns, so the sequence reads left-to-right. Fixed the desktop gallery title to the full column width.
+47. Removed the lightbox title and detail caption, leaving the image, count and navigation.
 
 ## 13. Credits
 
