@@ -22,7 +22,7 @@
 <link rel="alternate" hreflang="ja" href="https://fernangz.github.io/palaciobelavista.com/ja/">
 <link rel="alternate" hreflang="it" href="https://fernangz.github.io/palaciobelavista.com/it/">
 <link rel="alternate" hreflang="x-default" href="https://fernangz.github.io/palaciobelavista.com/">
-<meta name="lastmod" content="2026-12-03T21:18:00+01:00">
+<meta name="lastmod" content="2026-12-03T21:20:00+01:00">
 <meta name="theme-color" content="#1b1a17">
 <meta name="format-detection" content="telephone=no">
 <meta name="geo.region" content="PT-11">
@@ -315,19 +315,15 @@ select{cursor:pointer}
 #overview .section__head h2{max-width:none}
 @media(min-width:64rem){#overview .section__head h2{white-space:nowrap;font-size:clamp(2.4rem,4vw,3.9rem)}}
 
-/* Gallery: row-major square grid (1-2-3, then 4-5-6) */
-@media(min-width:48rem){
-  .gallery__grid{display:grid;columns:auto;grid-template-columns:repeat(2,1fr);gap:1.1rem}
-  .gallery__item{display:block;margin:0}
-  .gallery__button{width:100%;height:auto}
-  .gallery__frame{position:relative;aspect-ratio:1;height:auto}
-  .gallery__frame picture{position:absolute;inset:0;display:block}
-  .gallery__frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-}
-@media(min-width:68rem){.gallery__grid{grid-template-columns:repeat(3,1fr);gap:1.3rem}}
 
 /* Titles use the full text column instead of 8-14ch caps */
 h2,h3,h4{max-width:none!important}
+
+/* JS masonry: round-robin columns, left-to-right order */
+@media(min-width:48rem){
+  .gallery__grid.is-masonry{columns:auto;display:block;position:relative}
+  .gallery__grid.is-masonry .gallery__item{position:absolute;margin:0;break-inside:auto}
+}
 </style>
 <noscript><style>.reveal,.reveal-img,.gallery__item{opacity:1!important;transform:none!important;clip-path:none!important}.site-header{background:rgba(252,243,228,.96);color:#1b1a17;border-bottom:1px solid rgba(27,26,23,.15)}.site-header::before{opacity:0}.menu-toggle{display:none}</style></noscript>
 <style>html[lang="zh-CN"] body{line-height:1.85}</style>
@@ -832,5 +828,6 @@ h2,h3,h4{max-width:none!important}
 </dialog>
 
 <script src="../app.js" defer></script>
+<script src="../gallery-masonry.js" defer></script>
 </body>
 </html>

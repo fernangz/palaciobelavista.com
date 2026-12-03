@@ -149,7 +149,7 @@ The supplied postcard is now the site’s visual system: cream stock, split phot
 
 - Navigation enters the full-screen menu below 68rem; it never wraps or crowds on tablets.
 - Footer stays 2-column until 90rem so translated labels fit.
-- Gallery: row-major square grid — three columns desktop, two tablet — and snap carousel mobile.
+- Gallery: variable-height masonry with round-robin columns — three desktop, two tablet — and snap carousel mobile; items read 1-2-3, then 4-5-6.
 - Buttons use `0.12em` tracking at 16px to avoid unnecessary wrapping.
 - German compounds hyphenate; footer headings are non-breaking.
 - No horizontal overflow at 320, 360, 390, 412, 768, 960, 1024, 1280 or 1440px in the Latin locales.
@@ -184,7 +184,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 - The gallery remains full-bleed on dark ink; craft images sit as framed plates on a cream mount; explicit dimensions and responsive AVIF/WebP/JPEG.
 - Video poster and below-fold images use native lazy loading; the contact map is eager-loaded and uses the pre-styled antique area artwork.
 - Visible third-party watermarks were removed by seam-cropping quiet areas and blending, not painting over architecture.
-- Gallery: row-major square grid — three columns desktop, two tablet — and 84%-viewport snap carousel mobile. One gallery, no filters, no photograph count and no visible captions; 20 images remain after removing the lantern, balcony, garden elevation, recital and painted-ceiling plates; they are ordered façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
+- Gallery: variable-height masonry with round-robin columns — three desktop, two tablet — and 84%-viewport snap carousel mobile. One gallery, no filters, no photograph count and no visible captions; 20 images remain after removing the lantern, balcony, garden elevation, recital and painted-ceiling plates; they are ordered façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
 - Hover/focus: soft brass radial light + thin inset frame; captions over a bottom gradient.
 - Lightbox: near-black blurred backdrop, large image, title/category, count, arrows, keyboard/swipe, no thumbnail strip; selects a viewport-appropriate variant instead of upscaling.
 
@@ -422,6 +422,7 @@ There is no contact form and no visible email address. The contact section gives
 43. Removed the 8-14ch heading caps so section titles use their full text column.
 44. Scoped the full-width rule to h2-h4 so the two-line “Palacio / Bela Vista” H1 remains unchanged.
 45. Rebuilt the contact map from the requested z15 view in a sepia old-map style, with a large decorative circle above the centre and no location pin.
+46. Restored the variable-height masonry gallery and distributed items round-robin across columns, so the sequence reads left-to-right. Fixed the desktop gallery title to the full column width.
 
 ## 13. Credits
 
