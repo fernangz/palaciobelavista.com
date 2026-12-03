@@ -142,14 +142,14 @@ The supplied postcard is now the site’s visual system: cream stock, split phot
 | Breakpoint | Changes |
 | --- | --- |
 | `< 22rem` | Wordmark hidden; emblem remains |
-| `36rem` | Characteristics 2 columns; gallery 2 columns; facts 3 columns |
+| `36rem` | Characteristics 2 columns; gallery 2-column grid; facts 3 columns |
 | `48rem` | Editorial grids; chapter layouts; 2-column footer |
-| `68rem` | Full desktop nav + header CTA; gallery 3 columns |
+| `68rem` | Full desktop nav + header CTA; gallery 3-column grid |
 | `90rem` | 3-column footer; maximum display scale |
 
 - Navigation enters the full-screen menu below 68rem; it never wraps or crowds on tablets.
 - Footer stays 2-column until 90rem so translated labels fit.
-- Gallery: 3-column masonry desktop, 2-column tablet, snap carousel mobile.
+- Gallery: row-major square grid — three columns desktop, two tablet — and snap carousel mobile.
 - Buttons use `0.12em` tracking at 16px to avoid unnecessary wrapping.
 - German compounds hyphenate; footer headings are non-breaking.
 - No horizontal overflow at 320, 360, 390, 412, 768, 960, 1024, 1280 or 1440px in the Latin locales.
@@ -184,7 +184,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 - The gallery remains full-bleed on dark ink; craft images sit as framed plates on a cream mount; explicit dimensions and responsive AVIF/WebP/JPEG.
 - Video poster and below-fold images use native lazy loading; the contact map is eager-loaded and uses the pre-styled antique area artwork.
 - Visible third-party watermarks were removed by seam-cropping quiet areas and blending, not painting over architecture.
-- Gallery: 3-column masonry desktop, 2-column tablet, 84%-viewport snap carousel mobile. One gallery, no filters, no photograph count and no visible captions; 20 images remain after removing the lantern, balcony, garden elevation, recital and painted-ceiling plates; they are ordered façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
+- Gallery: row-major square grid — three columns desktop, two tablet — and 84%-viewport snap carousel mobile. One gallery, no filters, no photograph count and no visible captions; 20 images remain after removing the lantern, balcony, garden elevation, recital and painted-ceiling plates; they are ordered façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
 - Hover/focus: soft brass radial light + thin inset frame; captions over a bottom gradient.
 - Lightbox: near-black blurred backdrop, large image, title/category, count, arrows, keyboard/swipe, no thumbnail strip; selects a viewport-appropriate variant instead of upscaling.
 
@@ -417,6 +417,7 @@ There is no contact form and no visible email address. The contact section gives
 38. Applied the 28 November French review: new home signature; three-line gallery note; removed five gallery photographs and visible captions; new property presentation and eleven-field Overview; moved and enlarged the dossier CTA; removed the contact address and dossier button; added the private-viewing CTA and map target; generated the black-and-white video QR in SVG and PNG.
 39. Added the expanded palace history to the property presentation and reordered the 20 gallery images: façade, entry, living rooms, views, main staircase, roof details, garden, azulejos.
 40. Increased the Overview paragraph size to 1.2rem, removed the documentation caveat and set the desktop title on one line.
+41. Changed the gallery from column-flow masonry to a row-major square grid, so images read 1-2-3 then 4-5-6.
 
 ## 13. Credits
 
