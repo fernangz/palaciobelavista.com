@@ -156,7 +156,7 @@ Keep the existing `--gold` tokens only if a warmer accent is still needed; the p
   - remove the dark card;
   - address, coordinates, property type and map link in a cream panel separated by hairlines;
   - labels in Noto Sans uppercase; values in Noto Serif;
-  - keep OSM attribution and static map.
+  - keep the static map.
 
 ### 4.5 Characteristics
 

@@ -22,7 +22,7 @@
 <link rel="alternate" hreflang="ja" href="https://fernangz.github.io/palaciobelavista.com/ja/">
 <link rel="alternate" hreflang="it" href="https://fernangz.github.io/palaciobelavista.com/it/">
 <link rel="alternate" hreflang="x-default" href="https://fernangz.github.io/palaciobelavista.com/">
-<meta name="lastmod" content="2026-12-03T20:53:00+01:00">
+<meta name="lastmod" content="2026-12-03T20:59:00+01:00">
 <meta name="theme-color" content="#1b1a17">
 <meta name="format-detection" content="telephone=no">
 <meta name="geo.region" content="PT-11">
@@ -295,6 +295,11 @@ select{cursor:pointer}
 /* Overview: title above the presentation copy */
 .overview__head{display:block;max-width:none}
 .overview__head .overview__story{margin-top:1.6rem;max-width:52rem}
+
+/* Overview copy scale and single-line desktop title */
+.overview__story p{font-size:1.2rem}
+#overview .section__head h2{max-width:none}
+@media(min-width:64rem){#overview .section__head h2{white-space:nowrap;font-size:clamp(2.4rem,4vw,3.9rem)}}
 </style>
 <noscript><style>.reveal,.reveal-img,.gallery__item{opacity:1!important;transform:none!important;clip-path:none!important}.site-header{background:rgba(252,243,228,.96);color:#1b1a17;border-bottom:1px solid rgba(27,26,23,.15)}.site-header::before{opacity:0}.menu-toggle{display:none}</style></noscript>
 <style>
@@ -712,7 +717,7 @@ html[dir="rtl"] .form__hp{left:auto;right:0;top:0;clip-path:inset(50%);overflow:
     <div class="shell">
       <header class="section__head overview__head reveal">
         <div><h2 id="overview-title">قصر خاص للبيع في لشبونة</h2></div>
-        <div class="section__head__intro overview__story"><p>يقع هذا المسكن التاريخي في شارع هادئ في ميزيريكورديا، بين شيادو ونهر تاجة، ويضم قاعات استقبال واسعة وأسقفًا مزخرفة وحديقة منعزلة وتراسات تطل على النهر.</p><p>عبر تاريخه، استقبل القصر أفرادًا من العائلات الملكية والنبلاء وشخصيات دولية بارزة، من بينهم أرسطو أوناسيس وجاكلين كينيدي أوناسيس وكالوست غولبنكيان وماريا كالاس وأماليا رودريغيز والكاتب الأسطوري إيان فليمنغ. ولا تزال هذه الروايات بحاجة إلى توثيق.</p><p>فرصة نادرة لامتلاك جزء من التراث المعماري في لشبونة.</p></div>
+        <div class="section__head__intro overview__story"><p>يقع هذا المسكن التاريخي في شارع هادئ في ميزيريكورديا، بين شيادو ونهر تاجة، ويضم قاعات استقبال واسعة وأسقفًا مزخرفة وحديقة منعزلة وتراسات تطل على النهر.</p><p>عبر تاريخه، استقبل القصر أفرادًا من العائلات الملكية والنبلاء وشخصيات دولية بارزة، من بينهم أرسطو أوناسيس وجاكلين كينيدي أوناسيس وكالوست غولبنكيان وماريا كالاس وأماليا رودريغيز والكاتب الأسطوري إيان فليمنغ.</p><p>فرصة نادرة لامتلاك جزء من التراث المعماري في لشبونة.</p></div>
       </header>
       <dl class="characteristics__grid">
 <div class="characteristics__item"><dt>نوع العقار</dt><dd>قصر بومبالي خاص</dd></div>
