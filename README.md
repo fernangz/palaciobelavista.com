@@ -27,7 +27,7 @@ A private Pombaline residence in Lisbon, presented through film, a 20-image gall
 | Coordinates | 38.7086386, -9.1443863 |
 | Email | palaciobelavista@gmail.com (mailto only) |
 
-The Google Maps link was removed. Location links point to OpenStreetMap; the map is a static, cookie-free image with OSM attribution.
+The Google Maps link was removed. The map is a static, cookie-free image.
 
 ## 2. Repository contents
 
@@ -191,7 +191,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 ### Video, Overview and map
 
 - Video is the first content section: a 1:1 entrance-hall poster with a cream-and-brass play plaque, never autoplaying; it opens a native-control dialog with captions. Runtime 42 seconds.
-- Contact carries the address, property type and nearest metro in Overview, and a small **static OSM image** styled as an antique area map, with no location pin. The map is not an iframe: no cookies, no third-party JS, and visible OSM attribution. Coordinates, asking price and the separate Property section are removed.
+- Contact carries viewing enquiries and a small **static map image** styled as an antique area map, with a translucent target circle. The map is not an iframe: no cookies and no third-party JS. The contact address, coordinates and asking price are removed.
 - The architecture plan drawing is no longer a separate section; the essential structural facts are carried in Overview and the gallery captions.
 
 ### Contact, footer and languages
@@ -250,7 +250,7 @@ The site targets **WCAG 2.2 AA** and was audited with Lighthouse plus manual che
 - Lightbox: arrow keys, Escape, focus return, labelled prev/next.
 - Film dialog: native controls, labelled close.
 - `prefers-reduced-motion` disables animation, transitions and smooth scroll.
-- Semantic landmarks/headings; one H1 per page (the property name in the video section); correct `<html lang>`; localized alt text; descriptive map alt and OSM attribution.
+- Semantic landmarks/headings; one H1 per page (the property name in the video section); correct `<html lang>`; localized alt text; descriptive map alt.
 - Arabic pages set `dir="rtl"` and keep logical reading order; CJK/Hindi pages declare the correct language subtag.
 - Known limits: published VTT captions are English in every locale (the standalone French export has French VTT); the reported areas, rooms and 1783 date still require documentary verification, and the bathroom schedule and floor count are unconfirmed; noindex is not privacy; the new translations should receive a native-speaker review before launch.
 
@@ -334,14 +334,14 @@ npx lighthouse https://fernangz.github.io/palaciobelavista.com/ \
   --output=html --output-path=./lighthouse-desktop.html
 ```
 
-**Improvements retained:** responsive AVIF/WebP/JPEG with dimensions; poster/image preload where useful; inline subset fonts; static OSM (no iframe); click-to-load film; single small vanilla JS; no analytics/third-party; removed reveal/clip effects and `content-visibility`; stable aspect ratios; reduced TBT/CLS. On macOS headless, `--disable-gpu` avoids a spurious GPU-teardown long task.
+**Improvements retained:** responsive AVIF/WebP/JPEG with dimensions; poster/image preload where useful; inline subset fonts; static map (no iframe); click-to-load film; single small vanilla JS; no analytics/third-party; removed reveal/clip effects and `content-visibility`; stable aspect ratios; reduced TBT/CLS. On macOS headless, `--disable-gpu` avoids a spurious GPU-teardown long task.
 
 ## 9. Assets
 
 - 20 gallery photographs in AVIF/WebP/JPEG at multiple widths, regenerated from the clean sources supplied in `assets/pictures/` (source folder kept out of the published repo). The garden-walk image was already clean and has no matching source file, so it was retained. Five photographs were removed in the 28 November review.
 - Original clean source photography lives in `assets/pictures/` and is kept out of the published repo; only the responsive derivatives are committed.
 - Film `assets/video/palacio-belavista.mp4`, 42 s H.264 fast-start; 1:1 entrance-hall poster in AVIF/WebP/JPEG; `palacio-belavista-en.vtt`.
-- Static OSM-derived antique area map in JPEG at three widths with a translucent target circle; OSM attribution.
+- Static antique area map in JPEG at three widths with a translucent target circle.
 - OG card `assets/img/og-image.jpg` (1200×630) in the postcard system with the supplied emblem; favicon, Apple touch and PWA icons derived from the same emblem.
 - Video QR in `qr/palacio-belavista-play-qr.svg` and high-resolution `.png`, black on white with the caption “SCAN TO DISCOVER THE PALACE”, pointing to `https://palaciobelavista.com/?play`. The QR decodes correctly; the custom domain must resolve before the file is sent to print.
 - Fonts are embedded as subsets; `FONT-LICENSES.md` records the Noto licences.
@@ -384,7 +384,7 @@ There is no contact form and no visible email address. The contact section gives
 5. Built the original editorial sections: hero, palace, architecture, interiors, craft, garden, film, gallery, private viewings, map, FAQ and form.
 6. Gallery: masonry/carousel, filters, hover light, lightbox, keyboard/swipe, responsive variants.
 7. Film: poster/play treatment, native video dialog, captions.
-8. Replaced Google Maps with a static OSM plan, brass pin and attribution.
+8. Replaced Google Maps with a static map plan and brass pin.
 9. Form: accessible fields, consent, honeypot, mailto fallback/static endpoint (later removed in favour of the dossier mailto).
 10. SEO: canonical, OG/Twitter, JSON-LD, image metadata, hreflang, sitemap.
 11. Accessibility: 16px floor, contrast, 44px targets, skip link, focus, landmarks, keyboard dialogs, reduced motion.
@@ -419,4 +419,4 @@ There is no contact form and no visible email address. The contact section gives
 
 ## 13. Credits
 
-Photography/film from the palace archive. **Noto Serif**, **Noto Sans** and the script-specific Noto families under SIL OFL; see `FONT-LICENSES.md`. Map data © OpenStreetMap contributors, ODbL. No third-party analytics/advertising/cookies/tracking. Website copy, photography and film remain property of Palacio Bela Vista; code not licensed for reuse without permission.
+Photography/film from the palace archive. **Noto Serif**, **Noto Sans** and the script-specific Noto families under SIL OFL; see `FONT-LICENSES.md`. No third-party analytics/advertising/cookies/tracking. Website copy, photography and film remain property of Palacio Bela Vista; code not licensed for reuse without permission.

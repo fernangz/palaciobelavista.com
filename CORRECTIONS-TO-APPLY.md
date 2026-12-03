@@ -119,13 +119,13 @@ A single 20-image gallery with no filters, no count, no visible captions and no 
 - Remove the exact-location pin.
 - Style the map as an 18th-century-inspired area view: sepia/paper treatment, brass/cream frame, no pin.
 - Keep an area caption such as **“Misericórdia / Chiado · Lisbon”**, not the exact street address on the map.
-- Keep OSM attribution.
+- Keep the map static and cookie-free.
 - Remove all price references.
 - Remove the visible email from the footer and any other visible copy.
 
 ### Open technical note
 
-The current map asset is an OpenStreetMap street plan, not a satellite/aerial photograph. It can be styled as an antique area map with no pin. If a true aerial/satellite image is required, a new source image is needed.
+The current map asset is a street plan, not a satellite/aerial photograph. It can be styled as an antique area map. If a true aerial/satellite image is required, a new source image is needed.
 
 ## 8. Footer
 
@@ -154,7 +154,7 @@ The current map asset is an OpenStreetMap street plan, not a satellite/aerial ph
 - Update all eleven locales, including new translations for **Overview**, **A palace of many wonders**, **Discover the Palacio**, and the map caption/alt.
 - Remove Property, Craft and FAQ markup, CSS and anchors.
 - Update desktop nav and mobile menu numbering.
-- Move the map markup and OSM attribution into Contact; remove the pin.
+- Move the map markup into Contact; remove the pin.
 - Remove gallery filters, count element and filter/count JavaScript.
 - Remove FAQ JSON-LD and breadcrumb/FAQ references.
 - Simplify footer markup and CSS.
@@ -166,6 +166,6 @@ The current map asset is an OpenStreetMap street plan, not a satellite/aerial ph
 
 ## 11. Implementation notes
 
-1. The contact map uses a pre-styled antique version of the existing OSM plan, with no pin. It is an area view, not satellite photography.
+1. The contact map uses a pre-styled antique version of the existing map plan, with a translucent target circle. It is an area view, not satellite photography.
 2. The footer keeps a minimal copyright line with a privacy-request mailto and all eleven languages. No separate privacy policy page exists yet.
 3. “Video: no changes” was applied to `/?play` behaviour; the review’s video copy removals were applied.
