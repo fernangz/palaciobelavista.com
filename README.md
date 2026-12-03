@@ -191,7 +191,7 @@ The page is ordered for a real-estate reader rather than an editorial one:
 ### Video, Overview and map
 
 - Video is the first content section: a 1:1 entrance-hall poster with a cream-and-brass play plaque, never autoplaying; it opens a native-control dialog with captions. Runtime 42 seconds.
-- Contact carries a private-viewing button and a small **static map image** styled as an antique area map, with a large decorative circle above the centre. The map is not an iframe: no cookies and no third-party JS. The contact address, coordinates and asking price are removed.
+- Contact carries a private-viewing button and a small **static map image** styled as a closer antique area view, with a large decorative circle on the palace location, slightly off-centre; the river occupies much less of the frame. The map is not an iframe: no cookies and no third-party JS. The contact address, coordinates and asking price are removed.
 - The architecture plan drawing is no longer a separate section; the essential structural facts are carried in Overview and the gallery captions.
 
 ### Contact, footer and languages
@@ -433,6 +433,7 @@ There is no contact form and no visible email address. The contact section gives
 54. Removed the three-line gallery note and let the title occupy the full width.
 55. Replaced the column masonry with justified rows: horizontal images receive wider slots, portrait images narrower slots, and each row fills the width.
 56. Folded the fountain into the Outdoor spaces value and removed the separate Fountain row.
+57. Tightened the contact map to a closer view, reduced the river, and moved the large circle onto the palace location slightly off-centre.
 
 ## 13. Credits
 
