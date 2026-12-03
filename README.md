@@ -341,7 +341,7 @@ npx lighthouse https://fernangz.github.io/palaciobelavista.com/ \
 - 20 gallery photographs in AVIF/WebP/JPEG at multiple widths, regenerated from the clean sources supplied in `assets/pictures/` (source folder kept out of the published repo). The garden-walk image was already clean and has no matching source file, so it was retained. Five photographs were removed in the 28 November review.
 - Original clean source photography lives in `assets/pictures/` and is kept out of the published repo; only the responsive derivatives are committed.
 - Film `assets/video/palacio-belavista.mp4`, 42 s H.264 fast-start; 1:1 entrance-hall poster in AVIF/WebP/JPEG; `palacio-belavista-en.vtt`.
-- Static antique area map in JPEG at three widths with a translucent target circle.
+- Static sepia-toned antique area map in JPEG at three widths with a large decorative circle above the centre, not centred on the palace.
 - OG card `assets/img/og-image.jpg` (1200×630) in the postcard system with the supplied emblem; favicon, Apple touch and PWA icons derived from the same emblem.
 - Video QR in `qr/palacio-belavista-play-qr.svg` and high-resolution `.png`, black on white with the caption “SCAN TO DISCOVER THE PALACE”, pointing to `https://palaciobelavista.com/?play`. The QR decodes correctly; the custom domain must resolve before the file is sent to print.
 - Fonts are embedded as subsets; `FONT-LICENSES.md` records the Noto licences.
@@ -421,6 +421,7 @@ There is no contact form and no visible email address. The contact section gives
 42. Swapped the music room ahead of the drawing room in the gallery sequence.
 43. Removed the 8-14ch heading caps so section titles use their full text column.
 44. Scoped the full-width rule to h2-h4 so the two-line “Palacio / Bela Vista” H1 remains unchanged.
+45. Rebuilt the contact map from the requested z15 view in a sepia old-map style, with a large decorative circle above the centre and no location pin.
 
 ## 13. Credits
 
