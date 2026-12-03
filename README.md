@@ -424,6 +424,7 @@ There is no contact form and no visible email address. The contact section gives
 45. Rebuilt the contact map from the requested z15 view in a sepia old-map style, with a large decorative circle above the centre and no location pin.
 46. Restored the variable-height masonry gallery and distributed items round-robin across columns, so the sequence reads left-to-right. Fixed the desktop gallery title to the full column width.
 47. Removed the lightbox title and detail caption, leaving the image, count and navigation.
+48. Set the antique map caption to 1rem padding with zero margin.
 
 ## 13. Credits
 
