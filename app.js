@@ -11,4 +11,19 @@ n.addEventListener("click",e=>{var s,c;const t=(c=(s=e.target).closest)==null?vo
     const close = document.querySelector('[data-film-close]');
     if (close) close.click();
   }, true);
+
+  const dialog = document.getElementById('film-modal');
+  if (dialog) {
+    const scrollToLogo = () => {
+      const logo = document.querySelector('.postcard-mark img');
+      if (!logo) return;
+      setTimeout(() => {
+        const top = logo.getBoundingClientRect().top + window.scrollY - (window.innerHeight - logo.offsetHeight) / 2;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
+      }, 60);
+    };
+    new MutationObserver(() => {
+      if (!dialog.open) scrollToLogo();
+    }).observe(dialog, { attributes: true, attributeFilter: ['open'] });
+  }
 })();

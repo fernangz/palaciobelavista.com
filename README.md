@@ -438,6 +438,7 @@ There is no contact form and no visible email address. The contact section gives
 59. Matched the reference first section: horizontal emblem/wordmark lockup, wider panel, larger photo, left-aligned copy and a tighter signature line.
 60. Made the `?play` deep link close the film dialog automatically when the video ends; normal playback is unchanged.
 61. Hid the fixed site header below 1080px and removed its reserved top spacing.
+62. On the `?play` deep link, closing the film now scrolls back to the `.postcard-mark` emblem.
 
 ## 13. Credits
 
