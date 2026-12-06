@@ -441,6 +441,7 @@ There is no contact form and no visible email address. The contact section gives
 62. On the `?play` deep link, closing the film now scrolls back to the `.postcard-mark` emblem.
 63. Removed the film section’s block padding below 1080px and simplified the mobile brand rules; the title now scales fluidly at narrow widths.
 64. Added `play-mode` for `?play`; below 1080px it permanently hides only the film poster button, leaving the section and emblem visible. Closing the film still scrolls to the emblem.
+65. Set the sub-1080 film section to 1.5rem block padding and removed the extra page-video offset.
 
 ## 13. Credits
 
