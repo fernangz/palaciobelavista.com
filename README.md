@@ -437,6 +437,7 @@ There is no contact form and no visible email address. The contact section gives
 58. Removed the address line from the menu footer, leaving the language selector.
 59. Matched the reference first section: horizontal emblem/wordmark lockup, wider panel, larger photo, left-aligned copy and a tighter signature line.
 60. Made the `?play` deep link close the film dialog automatically when the video ends; normal playback is unchanged.
+61. Hid the fixed site header below 1080px and removed its reserved top spacing.
 
 ## 13. Credits
 
