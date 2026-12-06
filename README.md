@@ -443,6 +443,7 @@ There is no contact form and no visible email address. The contact section gives
 64. Added `play-mode` for `?play`; below 1080px it permanently hides only the film poster button, leaving the section and emblem visible. Closing the film still scrolls to the emblem.
 65. Set the sub-1080 film section to 1.5rem block padding and removed the extra page-video offset.
 66. Below 1080px in `?play` mode, hid the entire poster column, leaving the copy-only section; it stays hidden after closing.
+67. Marked the reported area as approximate in every locale.
 
 ## 13. Credits
 
