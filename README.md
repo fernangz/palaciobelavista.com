@@ -440,6 +440,7 @@ There is no contact form and no visible email address. The contact section gives
 61. Hid the fixed site header below 1080px and removed its reserved top spacing.
 62. On the `?play` deep link, closing the film now scrolls back to the `.postcard-mark` emblem.
 63. Removed the film section’s block padding below 1080px and simplified the mobile brand rules; the title now scales fluidly at narrow widths.
+64. Hidden the video section while `?play` is active, restoring it and scrolling to the emblem when the film closes.
 
 ## 13. Credits
 

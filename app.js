@@ -15,6 +15,7 @@ n.addEventListener("click",e=>{var s,c;const t=(c=(s=e.target).closest)==null?vo
   const dialog = document.getElementById('film-modal');
   if (dialog) {
     const scrollToLogo = () => {
+      document.documentElement.classList.remove('play-mode');
       const logo = document.querySelector('.postcard-mark img');
       if (!logo) return;
       setTimeout(() => {
