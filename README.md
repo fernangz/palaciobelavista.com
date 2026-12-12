@@ -453,6 +453,7 @@ There is no contact form and no visible email address. The contact section gives
 72. Changed the landing background to #dac6bc.
 73. Added a Contact dialog with the Web3Forms first-name, last-name, phone, email and message fields, localized labels and inline success/error feedback.
 74. Versioned `landing.css`/`landing.js` query strings to bypass stale CDN copies of the contact script.
+75. Unified the video and contact dialog styling, removed the film label and fitted the video dialog to the portrait film.
 
 ## 13. Credits
 
