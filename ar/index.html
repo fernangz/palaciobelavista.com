@@ -51,7 +51,7 @@
         <p class="hero__place">لشبونة · البرتغال</p>
         <span class="hero__rule" aria-hidden="true"></span>
         <p class="hero__status">للبيع</p>
-        <a class="hero__contact" href="mailto:palaciobelavista@gmail.com?subject=Contact%20%E2%80%94%20Palacio%20Bela%20Vista">تواصل</a>
+        <button class="hero__contact" type="button" data-contact-open>تواصل</button>
       </div>
     </div>
   </section>
@@ -81,6 +81,27 @@
       <button class="film-dialog__close" type="button" data-film-close>إغلاق <span aria-hidden="true">×</span></button>
     </div>
     <div class="film-dialog__frame" id="film-frame"></div>
+  </div>
+</dialog>
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+  <div class="contact-dialog__shell">
+    <div class="contact-dialog__top">
+      <h2 id="contact-dialog-title">تواصل</h2>
+      <button class="contact-dialog__close" type="button" data-contact-close>إغلاق <span aria-hidden="true">×</span></button>
+    </div>
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" data-send="إرسال" data-sending="جارٍ الإرسال…" data-success="شكرًا. سنتواصل معك." data-error="حدث خطأ. يرجى المحاولة مرة أخرى.">
+      <input type="hidden" name="access_key" value="a3916459-d5d5-4360-9fa0-c52ffaa860c6">
+      <input type="hidden" name="subject" value="تواصل — Palacio Bela Vista">
+      <div class="contact-form__grid">
+        <label for="contact-first">الاسم<input id="contact-first" type="text" name="name" autocomplete="given-name" required></label>
+        <label for="contact-last">الاسم الأخير<input id="contact-last" type="text" name="lastname" autocomplete="family-name" required></label>
+        <label for="phone">الهاتف<input id="phone" type="tel" name="phone" autocomplete="tel" required></label>
+        <label for="contact-email">البريد الإلكتروني<input id="contact-email" type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <label for="contact-message">الرسالة (اختياري)<textarea id="contact-message" name="message" rows="5"></textarea></label>
+      <button type="submit">إرسال</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </dialog>
 </body>

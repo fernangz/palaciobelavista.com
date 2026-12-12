@@ -65,6 +65,61 @@
     });
   }
 
+
+  const contactDialog = document.getElementById('contact-dialog');
+  const contactOpener = document.querySelector('[data-contact-open]');
+  const contactClose = document.querySelector('[data-contact-close]');
+  const contactForm = document.querySelector('.contact-form');
+
+  const openContact = () => {
+    if (!contactDialog || contactDialog.open) return;
+    contactDialog.showModal();
+    lock();
+    const first = contactDialog.querySelector('input:not([type="hidden"])');
+    if (first) setTimeout(() => first.focus(), 30);
+  };
+  const closeContact = () => {
+    if (contactDialog && contactDialog.open) contactDialog.close();
+  };
+
+  if (contactOpener) contactOpener.addEventListener('click', openContact);
+  if (contactClose) contactClose.addEventListener('click', closeContact);
+  if (contactDialog) {
+    contactDialog.addEventListener('click', (e) => { if (e.target === contactDialog) closeContact(); });
+    contactDialog.addEventListener('cancel', (e) => { e.preventDefault(); closeContact(); });
+    contactDialog.addEventListener('close', unlock);
+  }
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!contactForm.reportValidity()) return;
+      const button = contactForm.querySelector('button[type="submit"]');
+      const status = contactForm.querySelector('.form-status');
+      const sendLabel = contactForm.dataset.send || (button ? button.textContent : 'Send');
+      if (button) { button.disabled = true; button.textContent = contactForm.dataset.sending || sendLabel; }
+      if (status) status.textContent = '';
+      try {
+        const response = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { Accept: 'application/json' }
+        });
+        const data = await response.json().catch(() => ({}));
+        if (response.ok && data.success) {
+          contactForm.reset();
+          if (status) status.textContent = contactForm.dataset.success || 'Thank you. We will be in touch.';
+        } else if (status) {
+          status.textContent = contactForm.dataset.error || 'Something went wrong. Please try again.';
+        }
+      } catch (error) {
+        if (status) status.textContent = contactForm.dataset.error || 'Something went wrong. Please try again.';
+      } finally {
+        if (button) { button.disabled = false; button.textContent = sendLabel; }
+      }
+    });
+  }
+
   if (playOnLoad) {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(open, 0), { once: true });
     else setTimeout(open, 0);

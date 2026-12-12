@@ -51,7 +51,7 @@
         <p class="hero__place">リスボン · ポルトガル</p>
         <span class="hero__rule" aria-hidden="true"></span>
         <p class="hero__status">販売中</p>
-        <a class="hero__contact" href="mailto:palaciobelavista@gmail.com?subject=Contact%20%E2%80%94%20Palacio%20Bela%20Vista">お問い合わせ</a>
+        <button class="hero__contact" type="button" data-contact-open>お問い合わせ</button>
       </div>
     </div>
   </section>
@@ -81,6 +81,27 @@
       <button class="film-dialog__close" type="button" data-film-close>閉じる <span aria-hidden="true">×</span></button>
     </div>
     <div class="film-dialog__frame" id="film-frame"></div>
+  </div>
+</dialog>
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+  <div class="contact-dialog__shell">
+    <div class="contact-dialog__top">
+      <h2 id="contact-dialog-title">お問い合わせ</h2>
+      <button class="contact-dialog__close" type="button" data-contact-close>閉じる <span aria-hidden="true">×</span></button>
+    </div>
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" data-send="送信" data-sending="送信中…" data-success="ありがとうございます。折り返しご連絡いたします。" data-error="エラーが発生しました。もう一度お試しください。">
+      <input type="hidden" name="access_key" value="a3916459-d5d5-4360-9fa0-c52ffaa860c6">
+      <input type="hidden" name="subject" value="お問い合わせ — Palacio Bela Vista">
+      <div class="contact-form__grid">
+        <label for="contact-first">名<input id="contact-first" type="text" name="name" autocomplete="given-name" required></label>
+        <label for="contact-last">姓<input id="contact-last" type="text" name="lastname" autocomplete="family-name" required></label>
+        <label for="phone">電話<input id="phone" type="tel" name="phone" autocomplete="tel" required></label>
+        <label for="contact-email">メール<input id="contact-email" type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <label for="contact-message">メッセージ（任意）<textarea id="contact-message" name="message" rows="5"></textarea></label>
+      <button type="submit">送信</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </dialog>
 </body>
