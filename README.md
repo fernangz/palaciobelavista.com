@@ -2,12 +2,14 @@
 
 Static website for **Palacio Bela Vista**, a Pombaline palace at **Rua do Ataíde 9, 1200-034 Lisboa**, parish of Misericórdia.
 
-- **Live for now:** https://fernangz.github.io/palaciobelavista.com/
+- **Live:** https://palaciobelavista.com/
 - **Repository:** https://github.com/fernangz/palaciobelavista.com
-- **Final domain (pending):** https://palaciobelavista.com
+- **Previous full site:** https://palaciobelavista.com/archive/
 - **Enquiries:** palaciobelavista@gmail.com (mailto links only)
 
-> The public name is **Palacio Bela Vista** (two words). The domain, repository and email address keep the compact `palaciobelavista.com` form; the video and VTT filenames also keep the hyphenated form.
+> The public name is **Palacio Bela Vista** (two words). The new visual lockup uses the Portuguese spelling **Palácio Bela Vista**. The domain, repository and email address keep the compact `palaciobelavista.com` form; the video and VTT filenames also keep the hyphenated form.
+>
+> **New version.** The root now serves a single-screen landing page with the entrance-hall film still, a video button, the emblem/wordmark, sale status, Contact and the footer bottom (no Back to top). The previous full site — gallery, Overview, Contact and map — is preserved at `/archive/` with its own assets.
 
 > **Hosting note.** The site is published on GitHub Pages at the repository URL while the final domain is arranged. GitHub Pages deploys after a push to `main`; the build and CDN usually update within 1–10 minutes, occasionally longer. A hard refresh or a fresh `curl -I` is the quickest way to confirm the new `last-modified` header. Canonical, hreflang, Open Graph and JSON-LD URLs currently use the GitHub Pages address, not the future domain.
 >
@@ -15,7 +17,7 @@ Static website for **Palacio Bela Vista**, a Pombaline palace at **Rua do Ataíd
 
 ## 1. Project overview
 
-A private Pombaline residence in Lisbon, presented through film, a 20-image gallery, an Overview of the property and a direct full-dossier request.
+A private Pombaline residence in Lisbon, presented through a film, a full-screen entrance-hall image, the emblem/wordmark, sale status and a direct Contact button. The previous gallery/Overview site is archived at `/archive/`.
 
 | Field | Value |
 | --- | --- |
@@ -31,7 +33,7 @@ The Google Maps link was removed. The map is a static, cookie-free image.
 
 ## 2. Repository contents
 
-This repo contains the **published static site only**, at the root. Locale pages live in their own folders so the public URLs are clean.
+The root contains the new landing page, `landing.css`, `landing.js`, shared assets and eleven locale folders. `archive/` contains the previous full site and its duplicated asset set so it remains browsable as-is.
 
 ```text
 index.html                  English (site root)
@@ -446,6 +448,7 @@ There is no contact form and no visible email address. The contact section gives
 67. Marked the reported area as approximate in every locale.
 68. Relabelled Rooms as Rooms / spaces (25); Bedrooms remains 12.
 69. Restored Rooms/Pièces and Bedrooms/Chambres, rounded the area to 1,037 m², and simplified Outdoor spaces to “Garden, stone fountain and terraces” / “Jardin en terrasses avec fontaine en pierre.”
+70. Archived the previous full site under `/archive/` and launched the new landing version with the entrance-hall image, film, centred brand lockup, sale status, Contact and footer bottom without Back to top.
 
 ## 13. Credits
 
