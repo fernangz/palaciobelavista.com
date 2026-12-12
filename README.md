@@ -450,6 +450,7 @@ There is no contact form and no visible email address. The contact section gives
 69. Restored Rooms/Pièces and Bedrooms/Chambres, rounded the area to 1,037 m², and simplified Outdoor spaces to “Garden, stone fountain and terraces” / “Jardin en terrasses avec fontaine en pierre.”
 70. Archived the previous full site under `/archive/` and launched the new landing version with the entrance-hall image, film, centred brand lockup, sale status, Contact and footer bottom without Back to top.
 71. On mobile, placed the brand/copy block above the film image.
+72. Changed the landing background to #dac6bc.
 
 ## 13. Credits
 
