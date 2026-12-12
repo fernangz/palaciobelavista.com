@@ -449,6 +449,7 @@ There is no contact form and no visible email address. The contact section gives
 68. Relabelled Rooms as Rooms / spaces (25); Bedrooms remains 12.
 69. Restored Rooms/Pièces and Bedrooms/Chambres, rounded the area to 1,037 m², and simplified Outdoor spaces to “Garden, stone fountain and terraces” / “Jardin en terrasses avec fontaine en pierre.”
 70. Archived the previous full site under `/archive/` and launched the new landing version with the entrance-hall image, film, centred brand lockup, sale status, Contact and footer bottom without Back to top.
+71. On mobile, placed the brand/copy block above the film image.
 
 ## 13. Credits
 

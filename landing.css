@@ -89,7 +89,8 @@ html.is-locked,html.is-locked body{overflow:hidden}
   .hero{padding:1rem}
   .hero__panel{grid-template-columns:1fr;gap:2.2rem;padding:1.25rem;min-height:0}
   .hero__media{max-width:38rem;justify-self:center}
-  .hero__copy{max-width:30rem}
+  .hero__copy{max-width:30rem;order:-1}
+  .hero__media{order:1}
   .hero__mark{height:7.5rem;margin-bottom:1.3rem}
   .hero__mark img{height:100%;width:auto}
 .hero__title{font-size:clamp(2.1rem,7vw,2.9rem)}
